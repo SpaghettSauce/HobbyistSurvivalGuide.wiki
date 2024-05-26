@@ -12,4 +12,5 @@
 
 В этих статьях будут рассматриваться более комплексные модули. Читать эти статьи можно в любом порядке
 
-* [I2C OLED DISPLAY](https://github.com/SpaghettSauce/HobbyistSurvivalGuide/wiki/I2C-OLED-DISPLAY)
+* [I2C OLED DISPLAY](https://github.com/SpaghettSauce/HobbyistSurvivalGuide/wiki/I2C-OLED-DISPLAY) [TBD]
+* 
