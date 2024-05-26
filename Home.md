@@ -23,3 +23,4 @@
 
 * [DFM (TFT)](https://github.com/SpaghettSauce/HobbyistSurvivalGuide/wiki/DFM)
 * [IMPERIAL VENZEL](https://github.com/SpaghettSauce/HobbyistSurvivalGuide/wiki/IMPERIAL-VENZEL)
+* [ROCKET](https://github.com/SpaghettSauce/HobbyistSurvivalGuide/wiki/Rocket)
