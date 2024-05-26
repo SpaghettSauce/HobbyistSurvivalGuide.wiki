@@ -13,4 +13,4 @@
 В этих статьях будут рассматриваться более комплексные модули. Читать эти статьи можно в любом порядке
 
 * [I2C OLED DISPLAY](https://github.com/SpaghettSauce/HobbyistSurvivalGuide/wiki/I2C-OLED-DISPLAY) [TBD]
-* [МОТОР N20](https://github.com/SpaghettSauce/HobbyistSurvivalGuide/wiki/%D0%9C%D0%9E%D0%A2%D0%9E%D0%A0-N20)
+* [МОТОР N20](https://github.com/SpaghettSauce/HobbyistSurvivalGuide/wiki/%D0%9C%D0%9E%D0%A2%D0%9E%D0%A0-N20) [TBD]
