@@ -7,8 +7,8 @@
 Рекомендую глянуть эти статьи прежде, чем переходить к следующим. 
 
 * [Servik & Motors](https://github.com/SpaghettSauce/HobbyistSurvivalGuide/wiki/Servik-&-Motors)
-* [LCD SCREEN](https://github.com/SpaghettSauce/HobbyistSurvivalGuide/wiki/LCD-SCREEN)
-* [ULTRASOUND](https://github.com/SpaghettSauce/HobbyistSurvivalGuide/wiki/ULTRASOUND)
+* [LCD SCREEN](https://github.com/SpaghettSauce/HobbyistSurvivalGuide/wiki/LCD-SCREEN)[TBD]
+* [ULTRASOUND](https://github.com/SpaghettSauce/HobbyistSurvivalGuide/wiki/ULTRASOUND)[TBD]
 
 ***
 
