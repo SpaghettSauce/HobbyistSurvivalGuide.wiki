@@ -7,7 +7,7 @@
 Рекомендую глянуть эти статьи прежде, чем переходить к следующим. 
 
 * [Servik & Motors](https://github.com/SpaghettSauce/HobbyistSurvivalGuide/wiki/Servik-&-Motors)
-* [tbd]
+* [https://github.com/SpaghettSauce/HobbyistSurvivalGuide/wiki/LCD-SCREEN](LCD SCREEN)
 
 ***
 
