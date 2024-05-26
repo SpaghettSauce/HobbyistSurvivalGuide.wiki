@@ -24,6 +24,6 @@
 ### Готовые проэкты
 
 В этих статьях расписаны проэкты в которых я лично учавствовал.
-* [DFM (TFT)](https://github.com/SpaghettSauce/HobbyistSurvivalGuide/wiki/DFM)
-* [IMPERIAL VENZEL](https://github.com/SpaghettSauce/HobbyistSurvivalGuide/wiki/IMPERIAL-VENZEL)
-* [ROCKET](https://github.com/SpaghettSauce/HobbyistSurvivalGuide/wiki/Rocket)
+* [DFM (TFT)](https://github.com/SpaghettSauce/HobbyistSurvivalGuide/wiki/DFM)[tbd]
+* [IMPERIAL VENZEL](https://github.com/SpaghettSauce/HobbyistSurvivalGuide/wiki/IMPERIAL-VENZEL) [tbd]
+* [ROCKET](https://github.com/SpaghettSauce/HobbyistSurvivalGuide/wiki/Rocket) [tbd]
