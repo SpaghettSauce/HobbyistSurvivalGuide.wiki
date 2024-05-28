@@ -6,7 +6,7 @@
 Ознакомившись с этими темами, у вас должна сложиться примерная картина, как работает Arduino, его модули и как сделать свои первые проэкты. 
 Рекомендую глянуть эти статьи прежде, чем переходить к следующим. 
 
-* [Пару слов](https://github.com/SpaghettSauce/HobbyistSurvivalGuide/wiki/%D0%9F%D0%B0%D1%80%D1%83-%D1%81%D0%BB%D0%BE%D0%B2)
+* [Пару слов](https://github.com/SpaghettSauce/HobbyistSurvivalGuide/wiki/%D0%9F%D0%B0%D1%80%D1%83-%D1%81%D0%BB%D0%BE%D0%B2)[TBD]
 * [Servik & Motors](https://github.com/SpaghettSauce/HobbyistSurvivalGuide/wiki/Servik-&-Motors)
 * [LCD SCREEN](https://github.com/SpaghettSauce/HobbyistSurvivalGuide/wiki/LCD-SCREEN)[TBD]
 * [ULTRASOUND](https://github.com/SpaghettSauce/HobbyistSurvivalGuide/wiki/ULTRASOUND)[TBD]
